@@ -1,0 +1,6 @@
+{
+  "name": "BENINLIFE: Kandi",
+  "description": "Jeu vidéo 3D en monde ouvert inspiré de GTA, situé à Kandi au nord du Bénin. Explorez la ville, conduisez motos et véhicules, rencontrez les habitants et accomplissez le Chapitre 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
